@@ -44,6 +44,7 @@ BRO information models are created in an Agile way. See programmaplan actielijn 
 
 ## 9.	Excellent maintenance 
 _UNCERTAIN IF THIS WILL BE A PRINCIPLE. This is about maintenance, not development of the standards. Maintenance might be responsibility of another organization._
+
 The BRO models must comply with a previously defined minimum quality. Maintenance of BRO standards is organized in compliance with BOMOS and Geonovum’s "Beheer Geo-standaarden". BRO standards are open. They are published under the following license: http://creativecommons.org/licenses/by-nd/3.0/nl/
 
 ## 10.	Comply to these principles or explain

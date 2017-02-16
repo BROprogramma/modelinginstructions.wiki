@@ -7,3 +7,4 @@ Contents:
 - Modeling principles
 - Modeling tooling: Enterprise Architect + Imvertor
 - Modeling rules and guidelines 
+- Tooling used by the modeling teams

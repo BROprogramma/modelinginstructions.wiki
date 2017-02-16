@@ -1,16 +1,18 @@
 # BRO modelleer-uitgangspunten 
 __Dit is nog een voorstel__
 
-## 1.	Niet het wiel opnieuw uitvinden
-Ontwikkel zoveel mogelijk op basis van internationale (of nationale) informatiemodellen. Bv ISO, OGC, INSPIRE, informatiemodellen van andere basisregistraties of het IMMetingen. Het kan ook gaan om onderdelen uit die standaarden.  
+## 1.	Do not reinvent
+Base information models as much as possible on international or national standards. For example ISO / OGC standards like Obsevations & Measurements, INSPIRE themes, or information models of Dutch key registers. It is also possible to just reuse some elements from a standard.   
 
-Het liefst ook hergebruik in bovenstaande volgorde. Eerst internationaal, dan Europees, dan nationale wettelijke standaarden en als laatste nationaal gebruikte standaarden.  De volgorde is niet op voorhand bindend. Het kan om redenen juist gewenst zijn om bijvoorbeeld een nationale standaard te verkiezen boven een internationale.
+Preferably, reuse standards in the order in which they are named above. So: international standards first, European ones second, and national standards last. While this is a preference it is not a requirement. In a specific case it may be desirable to choose a national standard over an international one. 
 
-Het kan zijn dat hergebruik van een compleet informatiemodel niet goed past omdat bijvoorbeeld de structuur (onderlinge relaties tussen klassen, eigenschappen van klassen) te ver afwijkt van wat binnen de BRO nodig is. In dat geval proberen we wel zo veel mogelijk de begrippen, de semantiek uit die modellen te hergebruiken. 
+Sometimes reuse of an information model is problematic because, for example, the structure (associations between classes, properties of classes) are too far removed from the requirements of the BRO domain. In that case, at least try to reuse the concepts and definitions i.e. the semantics of the standard.
 
-## 2.	Eerst begrippen definiëren, daarna modelleren
-Eerst worden begrippen gedefinieerd, dan pas informatiemodellen gemaakt waarin de begrippen in samenhang tot elkaar gebracht worden. De begrippen uit de BRO modellen worden gepubliceerd in het geoconceptenregister. Ze hebben allemaal een persistente URI.
+## 2.	Define concepts before modeling
+__THIS PRINCIPLE IS UNDER DISCUSSION__
+First define the concepts in your universe of discourse, then create information models in which these concepts are used and the relations between them are modelled. BRO concepts are published in the geoconceptenregister. Each concept has a persistent URI.
 
+__Rest needs translation __
 ## 3.	NEN3610  volgen 
 NEN3610 is één van de geo-standaarden op de pas-toe-of-leg-uit lijst en heeft als scope informatiemodellering. Het geeft termen, definities, relaties en algemene regels voor de uitwisseling van informatie over aan de aarde gerelateerde ruimtelijke objecten. De basismodelleerregels uit NEN3610 worden in BRO modellen gevolgd, en er wordt aangesloten bij het conceptuele (abstracte) model van de geografische werkelijkheid uit NEN3610.
 NEN3610 volgen betekent ook dat 

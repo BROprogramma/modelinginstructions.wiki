@@ -1,5 +1,5 @@
 # BRO modelleer-uitgangspunten 
-_Dit is nog een voorstel_
+_This is a draft!_
 
 ## 1.	Do not reinvent
 Base information models as much as possible on international or national standards. For example ISO / OGC standards like Obsevations & Measurements, INSPIRE themes, or information models of Dutch key registers. It is also possible to just reuse some elements from a standard.   
@@ -10,6 +10,7 @@ Sometimes reuse of an information model is problematic because, for example, the
 
 ## 2.	Define concepts before modeling
 _THIS PRINCIPLE IS UNDER DISCUSSION_
+
 First define the concepts in your universe of discourse, then create information models in which these concepts are used and the relations between them are modelled. BRO concepts are published in the geoconceptenregister. Each concept has a persistent URI.
 
 

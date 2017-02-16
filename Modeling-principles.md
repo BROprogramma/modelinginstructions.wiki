@@ -1,5 +1,5 @@
 # BRO modelleer-uitgangspunten 
-__Dit is nog een voorstel__
+_Dit is nog een voorstel_
 
 ## 1.	Do not reinvent
 Base information models as much as possible on international or national standards. For example ISO / OGC standards like Obsevations & Measurements, INSPIRE themes, or information models of Dutch key registers. It is also possible to just reuse some elements from a standard.   
@@ -9,36 +9,40 @@ Preferably, reuse standards in the order in which they are named above. So: inte
 Sometimes reuse of an information model is problematic because, for example, the structure (associations between classes, properties of classes) are too far removed from the requirements of the BRO domain. In that case, at least try to reuse the concepts and definitions i.e. the semantics of the standard.
 
 ## 2.	Define concepts before modeling
-__THIS PRINCIPLE IS UNDER DISCUSSION__
+_THIS PRINCIPLE IS UNDER DISCUSSION_
 First define the concepts in your universe of discourse, then create information models in which these concepts are used and the relations between them are modelled. BRO concepts are published in the geoconceptenregister. Each concept has a persistent URI.
 
-__Rest needs translation __
-## 3.	NEN3610  volgen 
-NEN3610 is één van de geo-standaarden op de pas-toe-of-leg-uit lijst en heeft als scope informatiemodellering. Het geeft termen, definities, relaties en algemene regels voor de uitwisseling van informatie over aan de aarde gerelateerde ruimtelijke objecten. De basismodelleerregels uit NEN3610 worden in BRO modellen gevolgd, en er wordt aangesloten bij het conceptuele (abstracte) model van de geografische werkelijkheid uit NEN3610.
-NEN3610 volgen betekent ook dat 
--	ISO 19107 en ISO 19109 gevolgd worden.
--	UML als modelleertaal gebruikt wordt.
 
-## 4.	Metamodel toepassen
-Ten behoeve van de nieuwe Omgevingswet ontwikkelen KING, Kadaster en Geonovum een metamodel. De BRO informatiemodellen worden met dit metamodel (versie x) als uitgangspunt opgesteld. 
+## 3.	Be NEN3610  compliant
+NEN3610 is one of the geo-standards on the Dutch Comply or Explain list (pas-toe-of-leg-uit lijst). The scope of NEN3610 is information modeling. It supplies terms, definitions, and rules for the exchange of information about spatial objects that are related to the Earth. The general modeling rules and guidelines from NEN3610 are followed in BRO information models, and BRO classes are related to the conceptual (abstract) model of geographic reality from NEN3610. 
 
-## 5.	Model driven approach hanteren
-Documentatie en XML schema’s voor uitwisseling worden gegenereerd uit het informatiemodel.
+NEN3610 compliance also means that 
+-	ISO 19107 and ISO 19109 are used.
+-	UML is used as modeling language.
 
-## 6.	BRO gebruikers bedienen
-De BRO modellen moeten de doelen van de BRO basisregistratie ondersteunen. Uiteindelijk gaat het om de gebruikers van de BRO. 
+## 4.	Use Metamodel 
+A general metamodel is being created by KING, Kadaster and Geonovum, with the goal of using the same meta model in information models created by these organizations and to be used for the DSO (Digital system for the environmental act, i.e. Digitaal stelsel omgevingswet). The BRO information models are based on this metamodel (versie 0.9). More specifically, a profile of this metamodel, which is explicitly aligned with ISO19109, is used. We call this KKG-ISO.
 
-## 7.	Alleen productmodellen
-Voor tranche 1 zijn domeinmodellen en productmodellen ontwikkeld. Het domeinmodel komt terug in de catalogus en is vrij van een bepaalde implementatie. Het productmodel is gebaseerd op een bepaalde implementatie zoals O&M. Voorstel is om direct NEN3610 conforme informatiemodellen te ontwikkelen omdat dit direct aansluit bij de implementatie (de gebruikers herkennen dit) en een stap uit het proces wordt gehaald. Dit laatste komt ten goede aan de planning.
-Deze informatiemodellen zijn gelijk van opzet aan wat in tranche 1 een ‘productmodel’ heet. Het ‘domeinmodel’ komt te vervallen.
+## 5.	Model driven approach 
+Documentation and XML schema’s for exchange of BRO information are generated from the information models. 
 
-Onder een BRO informatiemodel komen indien nodig afgeleide productmodellen, bijvoorbeeld voor verschillende berichtsoorten voor inname en uitgifte. 
+## 6.	Serve the BRO users 
+The BRO models must support the goals of the BRO key register. When it comes down to it, it's about the BRO users (more than the BRO data providers). 
 
-## 8.	Agile informatiemodellen ontwikkelen
-BRO informatiemodellen worden op een Agile manier ontwikkeld. Zie programmaplan actielijn standaarden voor verdere uitwerking van dit punt.
+## 7.	Domain models vs product models
+For tranche 1, both domain models and product models were developed. Each domain model is described in a BRO catalog. Domain models are implementation independent. BRO product models are based on a certain implementation such as O&M. 
 
-## 9.	Uitstekend beheren
-De BRO modellen moeten voldoen aan een vooraf gedefinieerde minimum kwaliteit. Beheer van de BRO standaarden wordt ingericht naar voorbeeld van BOMOS en Geonovum’s Beheer Geo-standaarden. BRO standaarden zijn open. Ze worden uitgegeven onder de volgende licentie: http://creativecommons.org/licenses/by-nd/3.0/nl/
+For later tranches, the idea is to create NEN3610 conformant information models directly and using O&M directly when it applies. The reason is that users recognize this and the number of modeling steps is reduced. 
 
-## 10.	Deze uitgangspunten toepassen
-Pas deze uitgangspunten toe of leg uit waarom niet. Waar een model NIET voldoet aan deze uitgangspunten moet dat verantwoord zijn in de gegevenscatalogus. 
+So we only create information models in the sense of what was called 'product models' in tranche 1. 'domain models' are no longer created. 
+
+'product models' in a different sense may be created. For one BRO information model, different product models may be created, for example for different messages for uploading BRO information and for requesting BRO information.  
+
+## 8.	Agile development of information models 
+BRO information models are created in an Agile way. See programmaplan actielijn standaarden for further description of the way of working. 
+
+## 9.	Excellent maintenance 
+The BRO models must comply with a previously defined minimum quality. Maintenance of BRO standards is organized in compliance with BOMOS and Geonovum’s "Beheer Geo-standaarden". BRO standards are open. They are published under the following license: http://creativecommons.org/licenses/by-nd/3.0/nl/
+
+## 10.	Comply to these principles or explain
+Comply to these principles or explain why you can't. If a BRO information model does not comply with these principles, this must be stated and arguments must be given of the reasons why, in its catalog. 

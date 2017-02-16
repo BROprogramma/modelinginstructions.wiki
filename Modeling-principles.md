@@ -1,4 +1,5 @@
-# Voorstel BRO modelleer-uitgangspunten 
+# BRO modelleer-uitgangspunten 
+__Dit is nog een voorstel__
 
 ## 1.	Niet het wiel opnieuw uitvinden
 Ontwikkel zoveel mogelijk op basis van internationale (of nationale) informatiemodellen. Bv ISO, OGC, INSPIRE, informatiemodellen van andere basisregistraties of het IMMetingen. Het kan ook gaan om onderdelen uit die standaarden.  

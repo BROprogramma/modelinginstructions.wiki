@@ -5,7 +5,7 @@
 * Imvertor: extension for EA for UML project validation, generation of XML schema, documentation, etc. 
 * File repository: BRO Dropbox 
 * Github [Code repository Imvertor][1]
-* Github (BROprogramma) holds this wiki. Currently the only other use is for public review of BRO information models. 
+* Github (BROprogramma) holds this wiki. Currently the only other use of this github organization is for public review of BRO information models. 
 * etc.
 
 [1]: https://bro-standaarden.slack.com

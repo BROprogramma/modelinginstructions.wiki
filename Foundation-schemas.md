@@ -20,12 +20,13 @@ This is a set of UML packages based on international standards, which are candid
  - Annex II
    - Geology
  - Annex III
-   - Energy Resources
-   - Environmental monitoring facilities 
-   - Human Health and Safety 
-   - MineralResources 
-   - Production and industrial facilities 
-   - Soil 
+    - Energy Resources
+    - Environmental monitoring facilities
+    - Environmental monitoring facilities 
+    - Human Health and Safety 
+    - Mineral Resources 
+    - Production and industrial facilities 
+    - Soil 
 
 
 [1]: http://www.isotc211.org

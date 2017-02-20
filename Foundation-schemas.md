@@ -1,6 +1,6 @@
 The Foundation Schemas are a set of UML packages based on international standards, which are candidates for reuse in BRO information models. Every BRO modeler should have these in their UML project in Enterprise Architect. They are available (read only) via Subversion. These international models are: 
 
-* [ISO TC/211][1]. The group working on geographic information standardization within ISO. Standards include:
+* ISO TC/211. The group working on geographic information standardization within ISO. Standards include:
  - ISO19107: Spatial Schema (a set of geometry classes)
  - ISO19108: Temporal Schema (time-related classes)
  - ISO19115: Metadata (spatial metadata properties on dataset and object level)
@@ -28,5 +28,3 @@ The Foundation Schemas are a set of UML packages based on international standard
     - Production and industrial facilities 
     - Soil 
 
-
-[1]: http://www.isotc211.org

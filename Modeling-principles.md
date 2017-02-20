@@ -9,12 +9,13 @@ Preferably, reuse standards in the order in which they are named above. So: inte
 Sometimes reuse of an information model is problematic because, for example, the structure (associations between classes, properties of classes) are too far removed from the requirements of the BRO domain. In that case, at least try to reuse the concepts and definitions i.e. the semantics of the standard.
 
 ## 2.	Define concepts before modeling
-_UNCERTAIN IF THIS WILL BE A PRINCIPLE_
+_Uncertain if this will be a principle_
 
 First define the concepts in your universe of discourse, then create information models in which these concepts are used and the relations between them are modelled. BRO concepts are published in the geoconceptenregister. Each concept has a persistent URI.
 
 ## 3.	Be NEN3610  compliant
 _To be updated. NEN3610 and KKG relationship must be made clear and this principle updated accordingly._
+
 NEN3610 is one of the geo-standards on the Dutch Comply or Explain list (pas-toe-of-leg-uit lijst). The scope of NEN3610 is information modeling. It supplies terms, definitions, and rules for the exchange of information about spatial objects that are related to the Earth. The general modeling rules and guidelines from NEN3610 are followed in BRO information models, and BRO classes are related to the conceptual (abstract) model of geographic reality from NEN3610. 
 
 NEN3610 compliance also means that 
@@ -43,7 +44,7 @@ So we only create information models in the sense of what was called 'product mo
 BRO information models are created in an Agile way. See programmaplan actielijn standaarden for further description of the way of working. 
 
 ## 9.	Excellent maintenance 
-_UNCERTAIN IF THIS WILL BE A PRINCIPLE. This is about maintenance, not development of the standards. Maintenance might be responsibility of another organization._
+_Uncertain if this will be a principle. This is about maintenance, not development of the standards. Maintenance might be responsibility of another organization and therefore out of scope for this list of principles._
 
 The BRO models must comply with a previously defined minimum quality. Maintenance of BRO standards is organized in compliance with BOMOS and Geonovum’s "Beheer Geo-standaarden". BRO standards are open. They are published under the following license: http://creativecommons.org/licenses/by-nd/3.0/nl/
 

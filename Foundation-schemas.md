@@ -1,4 +1,4 @@
-This is a set of UML packages based on international standards, which are candidates for reuse in BRO information models. The sources of these international models are: 
+This is a set of UML packages based on international standards, which are candidates for reuse in BRO information models. These international models are: 
 
 * [ISO TC/211][1]. The group working on geographic information standardization within ISO. Standards include:
  - ISO19107: Spatial Schema (a set of geometry classes)

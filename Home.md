@@ -1,5 +1,7 @@
 Welcome to the BRO modeling instructions wiki!
 
+BRO stands for Basisregistratie Ondergrond - Key register Subsurface. It is a large set of information about what's below the surface of the Netherlands. The information is divided into 26 'registration objects[1]' (currently - there may be a few more or less in the end), each of which will be described in their own information model.
+
 This wiki contains information about how modeling of BRO information models is done. It has guidelines and instructions etc.
 
 Contents: 
@@ -8,3 +10,5 @@ Contents:
 - Modeling tooling: Enterprise Architect + Imvertor
 - Modeling rules and guidelines 
 - Tooling used by the modeling teams
+
+[1]: https://www.broinfo.nl/registratieobjecten

@@ -1,31 +1,31 @@
 This is a set of UML packages based on international standards, which are candidates for reuse in BRO information models. The sources of these international models are: 
 
 * [ISO TC/211][1]. The group working on geographic information standardization within ISO. Standards include:
-** ISO19107: Spatial Schema (a set of geometry classes)
-** ISO19108: Temporal Schema (time-related classes)
-** ISO19115: Metadata (spatial metadata properties on dataset and object level)
-** ISO19123: Coverages (data structures that map points in space and time to property values)
-** ISO19156: Observations & Measurements (generic data model for the act of measuring properties)
+ - ISO19107: Spatial Schema (a set of geometry classes)
+ - ISO19108: Temporal Schema (time-related classes)
+ - ISO19115: Metadata (spatial metadata properties on dataset and object level)
+ - ISO19123: Coverages (data structures that map points in space and time to property values)
+ - ISO19156: Observations & Measurements (generic data model for the act of measuring properties)
 * OGC. Open Geospatial Consortium, international standards organization for spatial standards
-** SWE Common Data Model 2.0: Information model about Sensor Web Enablement 
-** WaterML2.0: Information model about water-related information
+ - SWE Common Data Model 2.0: Information model about Sensor Web Enablement 
+ - WaterML2.0: Information model about water-related information
 * INSPIRE Base Models: abstract models from the INSPIRE program
-** Activity Complex (abstract model about places were activities take place)
-** Coverages (see above)
-** Observations (based on ISO Observations and Measurements)
+ - Activity Complex (abstract model about places were activities take place)
+ - Coverages (see above)
+ - Observations (based on ISO Observations and Measurements)
 * INSPIRE Base Types
-** Base Types
-** Base Types 2
+ - Base Types
+ - Base Types 2
 * INSPIRE Themes (specific information models by subject)
-** Annex II
-*** Geology
-** Annex III
-*** Energy Resources
-*** Environmental monitoring facilities 
-*** Human Health and Safety 
-*** MineralResources 
-*** Production and industrial facilities 
-*** Soil 
+ - Annex II
+   - Geology
+ - Annex III
+   - Energy Resources
+   - Environmental monitoring facilities 
+   - Human Health and Safety 
+   - MineralResources 
+   - Production and industrial facilities 
+   - Soil 
 
 
 [1]: http://www.isotc211.org

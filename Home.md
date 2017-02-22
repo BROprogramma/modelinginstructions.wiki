@@ -6,4 +6,11 @@ There will be two teams working on these information models - these pages are fo
 
 This wiki contains information about how modeling of BRO information models is done. It has guidelines and instructions etc.
 
+### Note
+Not yet addressed in this wiki: 
+* Instructions about getting Enterprise Architect ready for use, including connection with Subversion, getting the Foundation Schemas and installing the metamodel profile. 
+* Instructions about installing and using Imvertor (possibly a reference to documentation elsewhere?)
+* "Spelregels data-analyse"?
+* ...
+
 [1]: https://www.broinfo.nl/registratieobjecten

@@ -6,9 +6,10 @@
 * Imvertor: extension for EA for UML project validation, generation of XML schema, documentation, etc. 
 * File repository: BRO Dropbox 
 * Github [Code repository Imvertor][1]
-* [ReSpec][3]. This is a W3C tool for creating standards documents in HTML. We will use an adapted version for BRO catalogs (documents containing the official description of registration objects). Work on customized ReSpec is currently in progress. For tips on using ReSpec, see https://github.com/w3c/respec.
+* [ReSpec][3]. This is a W3C tool for creating standards documents in HTML. We will use an adapted version for BRO catalogs (documents containing the official description of registration objects). Work on customized ReSpec is currently in progress. For tips on using ReSpec, see the [W3C ReSpec wiki][4].
 * etc.
 
 [1]: https://bro-standaarden.slack.com
 [2]: https://github.com/Imvertor
 [3]: https://github.com/geonovum/respec
+[4]: https://github.com/w3c/respec/wiki/User's-Guide

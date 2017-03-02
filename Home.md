@@ -10,7 +10,7 @@ This wiki contains information about how modeling of BRO information models is d
 Not yet addressed in this wiki: 
 * Instructions about getting Enterprise Architect ready for use, including connection with Subversion, getting the Foundation Schemas and installing the metamodel profile. 
 * Instructions about installing and using Imvertor (possibly a reference to documentation elsewhere?)
-// * "Spelregels data-analyse"?
+* "Spelregels data-analyse" ook opnemen?
 * ...
 
 [1]: https://www.broinfo.nl/registratieobjecten

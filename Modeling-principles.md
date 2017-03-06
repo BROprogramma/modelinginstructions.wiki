@@ -50,7 +50,15 @@ _Uncertain if this will be a principle. This is about maintenance, not developme
 
 The BRO models must comply with a previously defined minimum quality. Maintenance of BRO standards is organized in compliance with BOMOS and Geonovum’s "Beheer Geo-standaarden". BRO standards are open. They are published under the following license: http://creativecommons.org/licenses/by-nd/3.0/nl/
 
-## 10.	Comply to these principles or explain
+## 10. Naming conventions
+
+* We use English language terms for the names of elements in the model i.e. classes, properties, definitions, etc. 
+
+* We use CamelCase concatenated words for names of elements in the model i.e. class names, attribute names and target role name of relationships. 
+
+* As documentation, we add both English and Dutch names and definitions in the model. 
+
+## 11.	Comply to these principles or explain
 Comply to these principles or explain why you can't. If a BRO information model does not comply with these principles, this must be stated and arguments must be given of the reasons why, in its catalog. 
 
 [1]: https://github.com/BROprogramma/modelinginstructions/wiki/Foundation-schemas

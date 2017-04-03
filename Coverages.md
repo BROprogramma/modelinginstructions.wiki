@@ -1,0 +1,1 @@
+ISO 19123 Coverages is a general standard for coverage geometry and functions. 

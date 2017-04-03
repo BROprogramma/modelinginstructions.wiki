@@ -1,4 +1,4 @@
-[Observations & Measurements][1] (OGC and ISO 19156:2011) is a general standard for the modeling and exchange of sensor data i.e. data obtained by observing some property of a feature of interest. This standard is relevant for a lot of BRO registration objects. See also the [OGC standards for O&M][1].
+[Observations & Measurements][1] (OGC and ISO 19156:2011) is a general standard for the modeling and exchange of sensor data i.e. data obtained by observing some property of a feature of interest. This standard is relevant for a lot of BRO registration objects. 
 
 O&M includes functionality for: 
 - Describing observations, both in-situ and ex-situ.

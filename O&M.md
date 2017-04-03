@@ -9,7 +9,7 @@ Describing specimens.
 - Describing the observation procedure.
 - Describing observation metadata.
 - Modeling observations that are related to one another, e.g. one is derived from the other.
-- Describing the results of observations. This is the most important part of O&M and different types of results can be recorded:
+- Describing the results of observations. Different types of results can be recorded:
   - Results that are constant, i.e. they do not vary in space and time. Different data types are possible. 
   - Results that vary, i.e. the property is dependent on some parameter. For example, the length of a rail varies with temperature. 
   - Results that are coverages. If the results of the observation vary, and the variation is temporal or spatial, then the result value is a coverage.

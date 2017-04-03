@@ -2,7 +2,8 @@
 
 O&M includes functionality for: 
 - Describing observations, both in-situ and ex-situ.
-- Describing the subject of observations i.e. a property of the feature of interest.
+- Describing the subject of observations i.e. a property of the "feature of interest", the thing being observed. The ultimate feature of interest is often a very general thing you cannot observe completely (for example, 'the weather' or 'the ocean'. O&M accounts for this by distinguishing the 'proximate' from the 'ultimate' feature of interest. 
+- Describing the thing making the observations ("sampling feature").
 - Describing features involved in sampling when making observations. Sampling can be done once or at discrete points in time.
 Describing specimens.
 - Describing the observation procedure.

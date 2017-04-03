@@ -1,4 +1,4 @@
-GeoSciML  is an exchange standard, based on web standards, for the exchange of geological data. It was developed by the International Union of Geological Sciences (IUGS ) Interoperability Working Group and is being standardized by the OGC. IT is an "application schema" of GML, and uses the O&M Encoding standard. The INSPIRE data specification Geology mentions it both as basis and as possible extension of the simpler INSPIRE Geology model. The current version of GeoSciML is 3.2.
+GeoSciML  is an exchange standard, based on web standards, for the exchange of geological data. It was developed by the International Union of Geological Sciences (IUGS ) Interoperability Working Group and is being standardized by the OGC. IT is an "application schema" of GML, and uses the O&M Encoding standard. The INSPIRE data specification Geology mentions it both as basis and as possible extension of the simpler INSPIRE Geology model.
 
 Functionality: 
 * Primarily meant for features you could find on a geological map, i.e. an interpretation of raw geological observations.

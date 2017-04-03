@@ -3,12 +3,11 @@ Modeling
 * [Metamodel][2]
 * [Foundation schemas][4]
 
-Standards
-* Relevant for [Tranche 2][3]
-  * [O & M][6]
-  * [Coverages][7]
-  * [GeoSciML][8]
-  * [SoilML][9]
+Standards relevant for [Tranche 2][3]
+* [O & M][6]
+* [Coverages][7] 
+* [GeoSciML][8]
+* [SoilML][9]
 
 Tooling
 * [Introduction][5]

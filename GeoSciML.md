@@ -2,7 +2,7 @@ GeoSciML  is an exchange standard, based on web standards, for the exchange of g
 
 Functionality: 
 * Primarily meant for features you could find on a geological map, i.e. an interpretation of raw geological observations.
-* Can also be used for observations based on borings, samples, and for analytical geological data. 
+* Can also be used for observations based on drilling, samples, and for analytical geological data. 
 * Includes possibilities for using geological timescales. 
 * Visualisation via GeoSciML-Portrayal + WMS / WFS. 
 

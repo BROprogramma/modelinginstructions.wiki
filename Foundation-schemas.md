@@ -21,7 +21,6 @@ The Foundation Schemas are a set of UML packages based on international standard
     * Geology
   * Annex III
     * Energy Resources
-    * Environmental monitoring facilities
     * Environmental monitoring facilities 
     * Human Health and Safety 
     * Mineral Resources 

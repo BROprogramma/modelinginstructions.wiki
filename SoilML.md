@@ -5,13 +5,13 @@ Related standards are the INSPIRE dataspecificatie Soil, eSoterML and ANZSoilML.
 SoilML could be applicable to several BRO registration objects about soil. 
 
 Functionality: 
-* Allows the description and classification of soil;
-* Allows the description of soil profiles, describing the character of a soil as a vertical sequence of soil horizons;
-* Contains a model for sampling and field/laboratory observations; and
+* Allows the description and classification of soil.
+* Allows the description of soil profiles, describing the character of a soil as a vertical sequence of soil horizons.
+* Contains a model for sampling and field/laboratory observations.
 * Contains a model for sensor-based monitoring of dynamic soil properties.
 * Has functionality for mapping the distribution of soils according to their type.
 
-==Note==
+## Note
 SoilML, INSPIRE Soil, eSoterML and ANZSoilML differ in the details of which functionality they provide. See 
 the [OGC IE report][1] for a detailed comparison (table 1). 
 

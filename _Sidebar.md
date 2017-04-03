@@ -8,6 +8,7 @@ Standards
   * [O & M][6]
   * [Coverages][7]
   * [GeoSciML][8]
+  * [SoilML][9]
 
 Tooling
 * [Introduction][5]
@@ -20,3 +21,4 @@ Tooling
 [6]: https://github.com/BROprogramma/modelinginstructions/wiki/O&M
 [7]: https://github.com/BROprogramma/modelinginstructions/wiki/Coverages
 [8]: https://github.com/BROprogramma/modelinginstructions/wiki/GeoSciML
+[9]: https://github.com/BROprogramma/modelinginstructions/wiki/SoilML

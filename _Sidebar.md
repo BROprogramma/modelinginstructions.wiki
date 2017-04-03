@@ -8,6 +8,7 @@ Standards relevant for [Tranche 2][3]
 * [Coverages][7] 
 * [GeoSciML][8]
 * [SoilML][9]
+* [WaterML][10]
 
 Tooling
 * [Introduction][5]
@@ -21,3 +22,4 @@ Tooling
 [7]: https://github.com/BROprogramma/modelinginstructions/wiki/Coverages
 [8]: https://github.com/BROprogramma/modelinginstructions/wiki/GeoSciML
 [9]: https://github.com/BROprogramma/modelinginstructions/wiki/SoilML
+[10]: https://github.com/BROprogramma/modelinginstructions/wiki/WaterML

@@ -7,6 +7,7 @@ Standards
 * Relevant for [Tranche 2][3]
   * [O & M][6]
   * [Coverages][7]
+  * GeoSciML[8]
 
 Tooling
 * [Introduction][5]
@@ -18,3 +19,4 @@ Tooling
 [5]: https://github.com/BROprogramma/modelinginstructions/wiki/Tooling-used-by-the-modeling-teams
 [6]: https://github.com/BROprogramma/modelinginstructions/wiki/O&M
 [7]: https://github.com/BROprogramma/modelinginstructions/wiki/Coverages
+[8]: https://github.com/BROprogramma/modelinginstructions/wiki/GeoSciML

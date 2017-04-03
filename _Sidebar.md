@@ -4,7 +4,7 @@ Modeling
 * [Foundation schemas][4]
 
 Standards
-* [Relevant for Tranche 2][3]
+* Relevant for [Tranche 2][3]
   * [Observations & Measurements][6]
 
 Tooling

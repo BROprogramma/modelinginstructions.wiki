@@ -1,9 +1,11 @@
 Modeling 
 * [Principles][1]
 * [Metamodel][2]
+
 Standards
 * [Relevant for Tranche 2][3]
 * [All foundation schemas][4]
+
 Tooling
 * [Introduction][5]
 

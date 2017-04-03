@@ -1,1 +1,1 @@
-ISO 19123 Coverages is a general standard for coverage geometry and functions. 
+ISO 19123 Coverages is a general standard for coverage geometry and functions. Like O&M, you can use it to model observation results; but a coverage is used when the result is of primary interest while the observation process etc. are of less importance. 

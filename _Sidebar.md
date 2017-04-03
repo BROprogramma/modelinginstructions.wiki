@@ -7,7 +7,7 @@ Standards
 * Relevant for [Tranche 2][3]
   * [O & M][6]
   * [Coverages][7]
-  * GeoSciML[8]
+  * [GeoSciML][8]
 
 Tooling
 * [Introduction][5]

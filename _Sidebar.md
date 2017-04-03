@@ -5,7 +5,7 @@ Modeling
 
 Standards
 * Relevant for [Tranche 2][3]
-  * [Observations & Measurements][6]
+  * [O & M][6]
 
 Tooling
 * [Introduction][5]

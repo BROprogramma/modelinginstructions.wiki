@@ -5,6 +5,13 @@ Functionality:
 * Can also be used for observations based on drilling, samples, and for analysis of specimens i.e. analytical geological data. 
 * Includes possibilities for using geological timescales. 
 * Visualisation via GeoSciML-Portrayal + WMS / WFS. 
+* Contains an information model for boreholes.
+* Contains an information model for describing earth materials.
+* Can be used to describe geological events.
+* Can be used to describe geologic structures (e.g. folds, shear displacements).
+* Can be used to describe the shape and nature of the Earth's land surface (i.e., landforms), created by natural Earth processes (eg, river channel, beach, moraine, mountain) or through human (anthropogenic) activity.
+* Can be used to describe geochronological interpretations.
+* Can be used to describe specimens and how they are obtained, prepared etc. 
 
 GeoSciML could be applicable for multiple BRO registration objects about geological data.  
 

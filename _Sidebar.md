@@ -1,10 +1,11 @@
 Modeling 
 * [Principles][1]
 * [Metamodel][2]
+* [Foundation schemas][4]
 
 Standards
 * [Relevant for Tranche 2][3]
-* [All foundation schemas][4]
+  * Observations & Measurements
 
 Tooling
 * [Introduction][5]

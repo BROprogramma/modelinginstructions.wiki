@@ -10,6 +10,7 @@ Standards relevant for [Tranche 2][3]
 * [SoilML][9]
 * [WaterML][10]
 * [INSPIRE Geology][11]
+* ]INSPIRE Soil][12]
 
 Tooling
 * [Introduction][5]
@@ -25,3 +26,4 @@ Tooling
 [9]: https://github.com/BROprogramma/modelinginstructions/wiki/SoilML
 [10]: https://github.com/BROprogramma/modelinginstructions/wiki/WaterML
 [11]: https://github.com/BROprogramma/modelinginstructions/wiki/INSPIRE-Geology
+[12]: https://github.com/BROprogramma/modelinginstructions/wiki/INSPIRE-Soil

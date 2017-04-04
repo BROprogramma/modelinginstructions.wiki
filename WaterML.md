@@ -35,7 +35,7 @@ Probably not relevant for BRO registration objects.
 
 Probably not relevant for BRO registration objects, as it focusses on surface water. 
 
-= Functionality part 4 GroundwaterML
+## Functionality part 4 GroundwaterML
 - Contains a conceptual and logical model for the exchange of groundwater data, as well as a GML/XML encoding with examples.
 - Description of physical underground water features e.g. hydrogeological units: distinct volumes of earth material that serve as containers for subsurface fluids and fluid bodies: distinct bodies of fluid (liquid or gas) that fill the voids in hydrogeological units.
 - Description of the flow of underground water.

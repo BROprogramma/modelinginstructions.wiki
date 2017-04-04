@@ -5,7 +5,7 @@
 - Part 4: GroundwaterML (in development)
 - [WaterML-WQ – an O&M and WaterML 2.0 profile for water quality data (1.0)][5] (best practice)
 
-# Functionality Part 1 Timeseries: 
+## Functionality Part 1 Timeseries: 
 - The representation of hydrological observations data with a specific focus on time series structures i.e. arrays of measurements taken over time.
 - Communicating the semantics of hydrological time series data; 
 - Description of time series resulting from direct observations i.e. raw data.
@@ -19,7 +19,7 @@ time series was created).
 
 WaterML part 1 Timeseries could be applicable to registration objects related to ground water.
 
-= Functionality Part 2 Ratings, Gaugings and Sections
+## Functionality Part 2 Ratings, Gaugings and Sections
 - In general this standard is about hydrology, focussing on surface water monitoring, i.e. the movement and distribution of water.
 - Describing gauging observations – the observations performed on two related phenomena for the purposes
 of developing or validating the relationship between them, in order to develop conversion tables.
@@ -30,7 +30,7 @@ such as river channels, storages etc.
 
 Probably not relevant for BRO registration objects. 
 
-= Functionality part 3 Surface hydrology features
+## Functionality part 3 Surface hydrology features
 - Contains a common conceptual information model for the identification of surface hydrologic features
 
 Probably not relevant for BRO registration objects, as it focusses on surface water. 

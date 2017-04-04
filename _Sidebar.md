@@ -10,7 +10,7 @@ Standards relevant for [Tranche 2][3]
 * [SoilML][9]
 * [WaterML][10]
 * [INSPIRE Geology][11]
-* ]INSPIRE Soil][12]
+* [INSPIRE Soil][12]
 
 Tooling
 * [Introduction][5]

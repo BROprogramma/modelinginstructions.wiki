@@ -15,7 +15,7 @@ Functionality relevant to tranche 2:
 - Grouping geologic objects into collections such as geological maps, thematic maps, or the required input to a geological model.
 
 
-Other functionality includes a way to describe lithology data, geological events and processes, geophysical monitoring stations, 
+Other functionality includes a way to describe lithology data, geological events and processes, geophysical monitoring stations, and geophysical measurement surveys.
 
 [1]: http://inspire.ec.europa.eu/id/document/tg/ge
 [2]: https://github.com/BROprogramma/modelinginstructions/wiki/GeoSciML

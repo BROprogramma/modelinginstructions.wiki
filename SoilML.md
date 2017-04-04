@@ -1,6 +1,6 @@
 ISO 28258, Soil quality — Digital exchange of soil-related data, commonly known as SoilML, is an exchange format based on XML, GML and O&M. It is meant for the exchange of all kinds of data about the soil, primarily for measurements. GML is used to express the location on earth the data is about. 
 
-Related standards are the INSPIRE dataspecificatie Soil, eSoterML and ANZSoilML. Within OGC there are efforts to consolidate these standards. The International Union of Soil Sciences (IUSS)  Working Group on Soil Information Standards (WGSIS) and OGC have conducted an interoperability experiment about this topic in 2015 (see [report][1]). 
+Related standards are the INSPIRE dataspecificatie Soil (which is based on SoilML), eSoterML and ANZSoilML. Within OGC there are efforts to consolidate these standards. The International Union of Soil Sciences (IUSS)  Working Group on Soil Information Standards (WGSIS) and OGC have conducted an interoperability experiment about this topic in 2015 (see [report][1]). 
 
 SoilML could be applicable to several BRO registration objects about soil. 
 

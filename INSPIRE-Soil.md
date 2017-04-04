@@ -14,7 +14,7 @@ Functionality:
 - The interchange of soil thematic maps as continuous phenomena (i.e. coverages).
 - There are no explicit constructs for soil contamination data in the Model. Contamination is implicitly included by the possibility of specifying contamination parameters for sites, profiles and profile elements.
 
-INSPIRE Soil could be relevant for BRO registration objects Booronderzoek, Bodemkaart van Nederland, and GeoTOP.
+INSPIRE Soil could be relevant for BRO registration objects Booronderzoek, Profielonderzoek, Bodemkaart van Nederland, and GeoTOP (not in tranche 2).
 
 [1]: http://inspire.ec.europa.eu/id/document/tg/so
 [2]: https://github.com/BROprogramma/modelinginstructions/wiki/O&M

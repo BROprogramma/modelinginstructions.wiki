@@ -3,7 +3,6 @@
 - [Part 2: Ratings, Gaugings and Sections][3]
 - [Part 3: Surface hydrology features][4] (candidate standard)
 - Part 4: GroundwaterML (in development)
-- [WaterML-WQ – an O&M and WaterML 2.0 profile for water quality data (1.0)][5] (best practice)
 
 ## Functionality Part 1 Timeseries: 
 - The representation of hydrological observations data with a specific focus on time series structures i.e. arrays of measurements taken over time.

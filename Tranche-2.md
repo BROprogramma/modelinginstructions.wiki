@@ -1,4 +1,4 @@
-The work on BRO is divided into 'tranches' i.e. phases. In Tranche 2, information models are created for the following themes (in English - Dutch):
+The work on BRO is divided into 'tranches' i.e. phases. In Tranche 2, information models are created for the following so-called 'registration objects' i.e. themes (in English - Dutch):
 
 - Borehole research - [Booronderzoek][1]
 - (English term tbd) - [Profielonderzoek][2]

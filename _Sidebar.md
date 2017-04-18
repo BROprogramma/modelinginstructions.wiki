@@ -11,6 +11,7 @@ Standards relevant for [Tranche 2][3]
 * [WaterML][10]
 * [INSPIRE Geology][11]
 * [INSPIRE Soil][12]
+* [INSPIRE Human health & safety][13]
 
 Tooling
 * [Introduction][5]
@@ -27,3 +28,4 @@ Tooling
 [10]: https://github.com/BROprogramma/modelinginstructions/wiki/WaterML
 [11]: https://github.com/BROprogramma/modelinginstructions/wiki/INSPIRE-Geology
 [12]: https://github.com/BROprogramma/modelinginstructions/wiki/INSPIRE-Soil
+[13]: https://github.com/BROprogramma/modelinginstructions/wiki/INSPIRE-Human-health-&-safety

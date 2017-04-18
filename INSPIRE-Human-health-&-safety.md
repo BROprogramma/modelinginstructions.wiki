@@ -1,0 +1,1 @@
+This INSPIRE theme is about statistical health data but also related environmental data. Groundwater quality data is also part of this. 

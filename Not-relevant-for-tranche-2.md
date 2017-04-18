@@ -1,4 +1,4 @@
-A non-complete list of standards which are not relevant for tranche 2. This is for convenience; if a standard is on this list you can assume you don't need it for tranche 2 registration objects.
+A non-complete list of standards which are not relevant for tranche 2 (but could be for other tranches). This is for convenience; if a standard is on this list you can assume you don't need to look at it for tranche 2 registration objects.
 
 - INSPIRE Hydrography: it only contains functionality for describing water networks and physical water objects, not observations. 
 - INSPIRE Production and industrial facilities: describes built objects such as factories and other facilities. This could be underground objects as well. Could be relevant for some BRO objects outside tranche 2 such as 

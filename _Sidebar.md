@@ -13,6 +13,7 @@ Standards relevant for [Tranche 2][3]
 * [INSPIRE Soil][12]
 * [INSPIRE Human health & safety][13]
 * [IMMetingen][15]
+* [SIKB0101][16]
 
 Standards [not relevant for Tranche 2][14]
 
@@ -34,3 +35,4 @@ Tooling
 [13]: https://github.com/BROprogramma/modelinginstructions/wiki/INSPIRE-Human-health-&-safety
 [14]: https://github.com/BROprogramma/modelinginstructions/wiki/Not-relevant-for-tranche-2
 [15]: https://github.com/BROprogramma/modelinginstructions/wiki/IMMetingen
+[16]: https://github.com/BROprogramma/modelinginstructions/wiki/SIKB0101

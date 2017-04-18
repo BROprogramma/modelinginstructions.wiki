@@ -12,6 +12,7 @@ Standards relevant for [Tranche 2][3]
 * [INSPIRE Geology][11]
 * [INSPIRE Soil][12]
 * [INSPIRE Human health & safety][13]
+* [IMMetingen][15]
 
 Standards [not relevant for Tranche 2][14]
 
@@ -32,3 +33,4 @@ Tooling
 [12]: https://github.com/BROprogramma/modelinginstructions/wiki/INSPIRE-Soil
 [13]: https://github.com/BROprogramma/modelinginstructions/wiki/INSPIRE-Human-health-&-safety
 [14]: https://github.com/BROprogramma/modelinginstructions/wiki/Not-relevant-for-tranche-2
+[15]: https://github.com/BROprogramma/modelinginstructions/wiki/IMMetingen

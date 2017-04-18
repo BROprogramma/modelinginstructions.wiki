@@ -14,6 +14,7 @@ Standards relevant for [Tranche 2][3]
 * [INSPIRE Human health & safety][13]
 
 Standards [not relevant for Tranche 2][14]
+
 Tooling
 * [Introduction][5]
 

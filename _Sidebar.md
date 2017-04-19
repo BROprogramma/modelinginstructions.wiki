@@ -15,6 +15,7 @@ Standards relevant for [Tranche 2][3]
 * [IMMetingen][15]
 * [SIKB0101][16]
 * [IMWA][17]
+* [Other standards][18]
 
 Standards [not relevant for Tranche 2][14]
 
@@ -38,3 +39,4 @@ Tooling
 [15]: https://github.com/BROprogramma/modelinginstructions/wiki/IMMetingen
 [16]: https://github.com/BROprogramma/modelinginstructions/wiki/SIKB0101
 [17]: https://github.com/BROprogramma/modelinginstructions/wiki/IMWA
+[18]: https://github.com/BROprogramma/modelinginstructions/wiki/Other-standards

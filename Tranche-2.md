@@ -2,7 +2,7 @@ The work on BRO is divided into 'tranches' i.e. phases. In Tranche 2, informatio
 
 - Borehole research - [Booronderzoek][1]
 - Borehole research - Pedology - [Bodemkundig profielonderzoek][2]
-- Groundwater level dossier - Grondwaterstandonderzoek][3]
+- Groundwater level dossier - [Grondwaterstandonderzoek][3]
 - Groundwater analysis report - [Grondwatersamenstellingsonderzoek][4]
 - Groundwater quality synthesis - [Synthese grondwaterkwaliteit][5]
 - Groundwater level synthesis - [Synthese grondwaterkwantiteit][6]

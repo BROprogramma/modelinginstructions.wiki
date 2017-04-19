@@ -1,13 +1,13 @@
 The work on BRO is divided into 'tranches' i.e. phases. In Tranche 2, information models are created for the following so-called 'registration objects' i.e. themes (in English - Dutch):
 
 - Borehole research - [Booronderzoek][1]
-- (English term tbd) - [Profielonderzoek][2]
-- Groundwater quantity research - [Grondwaterstandonderzoek][3]
-- Groundwater quality research - [Grondwatersamenstellingsonderzoek][4]
-- (English term tbd) - [Synthese grondwaterkwaliteit][5]
-- (English term tbd) - [Synthese grondwaterkwantiteit][6]
-- Soil map of the Netherlands - [Bodemkaart van Nederland schaal 1:50.000][7]
-- (English term tbd) - [Geomorfologische kaart schaal 1:50.000][8]
+- Borehole research - Pedology - [Bodemkundig profielonderzoek][2]
+- Groundwater level dossier - Grondwaterstandonderzoek][3]
+- Groundwater analysis report - [Grondwatersamenstellingsonderzoek][4]
+- Groundwater quality synthesis - [Synthese grondwaterkwaliteit][5]
+- Groundwater level synthesis - [Synthese grondwaterkwantiteit][6]
+- Soil and groundwater map - [Bodem- en grondwatertrappenkaart][7]
+- Geomorphological map - [Geomorfologische kaart][8]
 
 [1]: https://www.broinfo.nl/booronderzoek-0
 [2]: https://www.broinfo.nl/profielonderzoek-0

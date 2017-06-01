@@ -1,5 +1,7 @@
 This is an overview of all registration objects, grouped by domain. Both Dutch and English names are included. The mnemonics are based on the English language name of the registration object. 
- 
+
+Also available as [excel file][1]
+
 BRO Registratiedomein | - english - | Mnm | BRO Registratieobject (type) | - english - | Mnm
 --------------------- | ----------- | --- | ---------------------------- | ------------|---
 Bodem- en grondonderzoek|Subsurface Research|SR|Geotechnisch sondeeronderzoek|Cone penetration test|CPT
@@ -29,3 +31,5 @@ Modellen|Models and Maps|MM |Bodem-  en grondwatertrappenkaart|Soil and groundwa
 | | | |REGIS|Hydrogeological model|HGM
 | | | |GeoTOP|GeoTOP model|GTM
 | | | |Koolwaterstofvoorkomen|Hydrocarbon accumulation|HCA
+
+[1]: https://github.com/BROprogramma/modelinginstructions/blob/master/Kopie%20van%2020170322%20Registratieobjecten%20mnemonics.xlsx?raw=true

@@ -1,6 +1,8 @@
 This is an overview of all registration objects, grouped by domain. Both Dutch and English names are included. The mnemonics are based on the English language name of the registration object. 
 
-Also available as [excel file][1]
+See [excel file][1]
+
+The overview is also shown below, but requires scrolling (scroll bar is at the bottom). 
 
 BRO Registratiedomein | - english - | Mnm | BRO Registratieobject (type) | - english - | Mnm
 --------------------- | ----------- | --- | ---------------------------- | ------------|---

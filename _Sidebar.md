@@ -2,6 +2,7 @@ Modeling
 * [Principles][1]
 * [Metamodel][2]
 * [Foundation schemas][4]
+* [Registration object list][19]
 
 Standards relevant for [Tranche 2][3]
 * [O & M][6]
@@ -40,3 +41,4 @@ Tooling
 [16]: https://github.com/BROprogramma/modelinginstructions/wiki/SIKB0101
 [17]: https://github.com/BROprogramma/modelinginstructions/wiki/IMWA
 [18]: https://github.com/BROprogramma/modelinginstructions/wiki/Other-standards
+[19]: https://github.com/BROprogramma/modelinginstructions/wiki/Registration-object-list

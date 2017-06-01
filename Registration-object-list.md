@@ -1,0 +1,31 @@
+This is an overview of all registration objects, grouped by domain. Both Dutch and English names are included. The mnemonics are based on the English language name of the registration object. 
+ 
+BRO Registratiedomein | - english - | Mnm | BRO Registratieobject (type) | - english - | Mnm
+--------------------- | ----------- | --- | ---------------------------- | ------------|---
+Bodem- en grondonderzoek|Subsurface Research|SR|Geotechnisch sondeeronderzoek|Cone penetration test|CPT
+| | | |Geo-elektrisch onderzoek|Geo-electric survey|GES
+| | | |Seismisch onderzoek|Seismic survey|SMS
+| | | |Booronderzoek|Borehole research|BHR
+| | | |Bodemkundig booronderzoek|Borehole research-Pedology|BHR-P
+| | | |Bodemkundig profielkuilonderzoek|Soil pit research|SPR
+Bodemkwaliteit|Soil Quality|SQ |Bodemmeetnet|Soil monitoring network|SMN
+| | | |Bodemsamenstellingsonderzoek|Soil analysis report|SAR
+Grondwater-monitoring|Groundwater Monitoring|GM|Grondwatermonitoringput|Groundwater monitoring well|GMW
+| | | |Grondwaterstandonderzoek|Groundwater level dossier|GLD
+| | | |Grondwatersamenstellingsonderzoek|Groundwater analysis report|GAR
+| | | |Grondwatermonitoringnet|Groundwater monitoring network|GMN
+| | | |Synthese Grondwaterkwantiteit|Groundwater level synthesis|GLS
+| | | |Synthese Grondwaterkwaliteit||Groundwater quality synthesis|GQS
+Mijnbouwwet|Exploration & Production|EP|Mijnbouwwet boorgatsysteem|Exploration borehole|EBH
+| | | |Mijnbouwwet booronderzoek|Exploration borehole research|EBR
+| | | |Mijnbouwwet  putsysteemProduction well system|PWS
+| | | |Mijnbouwwet productiedossier|Production figures dossier|PFD
+| | | |Mijnbouwwetvergunning|Exploration production (and storage) licence|EPL
+| | | |Koolwaterstof reservedossier|Hydrocarbon reserves dossier|HRD
+Grondwater-gebruik|Groundwater Utilisation|GU |Grondwatergebruiksysteem|Groundwater utilisation facility|GUF
+| | | |Grondwaterproductiedossier|Groundwater production dossier|GPD
+Modellen|Models and Maps|MM |Bodem-  en grondwatertrappenkaart|Soil and groundwater  map|SGM
+| | | |Geomorfologische kaart|Geomorphological map|GMM
+| | | |REGIS|Hydrogeological model|HGM
+| | | |GeoTOP|GeoTOP model|GTM
+| | | |Koolwaterstofvoorkomen|Hydrocarbon accumulation|HCA

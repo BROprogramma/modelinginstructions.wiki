@@ -13,23 +13,23 @@ Bodem- en grondonderzoek|Subsurface Research|SR|Geotechnisch sondeeronderzoek|Co
 | | | |Bodemkundig booronderzoek|Borehole research-Pedology|BHR-P
 | | | |Bodemkundig profielkuil-onderzoek|Soil pit research|SPR
 Bodemkwaliteit|Soil Quality|SQ |Bodemmeetnet|Soil monitoring network|SMN
-| | | |Bodem-samenstellings-onderzoek|Soil analysis report|SAR
+| | | |Bodemsamenstellings-onderzoek|Soil analysis report|SAR
 Grondwater-monitoring|Groundwater Monitoring|GM|Grondwater-monitoringput|Groundwater monitoring well|GMW
 | | | |Grondwater-standonderzoek|Groundwater level dossier|GLD
 | | | |Grondwater-samenstellings-onderzoek|Groundwater analysis report|GAR
-| | | |Grondwaterm-onitoringnet|Groundwater monitoring network|GMN
+| | | |Grondwater-monitoringnet|Groundwater monitoring network|GMN
 | | | |Synthese Grondwaterkwantiteit|Groundwater level synthesis|GLS
 | | | |Synthese Grondwaterkwaliteit||Groundwater quality synthesis|GQS
 Mijnbouwwet|Exploration & Production|EP|Mijnbouwwet boorgatsysteem|Exploration borehole|EBH
 | | | |Mijnbouwwet booronderzoek|Exploration borehole research|EBR
 | | | |Mijnbouwwet  putsysteem|Production well system|PWS
 | | | |Mijnbouwwet productiedossier|Production figures dossier|PFD
-| | | |Mijnbouwwetvergunning|Exploration production (and storage) licence|EPL
+| | | |Mijnbouwwet-vergunning|Exploration production (and storage) licence|EPL
 | | | |Koolwaterstof reservedossier|Hydrocarbon reserves dossier|HRD
 Grondwater-gebruik|Groundwater Utilisation|GU |Grondwater-gebruiksysteem|Groundwater utilisation facility|GUF
 | | | |Grondwater-productiedossier|Groundwater production dossier|GPD
-Modellen|Models and Maps|MM |Bodem-  en grondwatertrappenkaart|Soil and groundwater  map|SGM
-| | | |Geomorfologische kaart|Geomorphological map|GMM
+Modellen|Models and Maps|MM |Bodem-  en grondwater-trappenkaart|Soil and groundwater  map|SGM
+| | | |Geomorfo-logische kaart|Geomorphological map|GMM
 | | | |REGIS|Hydrogeological model|HGM
 | | | |GeoTOP|GeoTOP model|GTM
 | | | |Koolwaterstof-voorkomen|Hydrocarbon accumulation|HCA

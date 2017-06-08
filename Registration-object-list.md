@@ -13,7 +13,7 @@ Bodem- en grond-onderzoek|Subsurface Research|SR|Geotechnisch sondeeronderzoek|C
 | | | |Bodemkundig booronderzoek|Borehole research-Pedology|BHR-P
 | | | |Bodemkundig profielkuilonderzoek|Soil pit research|SPR
 Bodem-kwaliteit|Soil Quality|SQ |Bodemmeetnet|Soil monitoring network|SMN
-| | | |Bodem-samenstellingsonderzoek|Soil analysis report|SAR
+| | | |Bodem-samenstellings-onderzoek|Soil analysis report|SAR
 Grondwater-monitoring|Groundwater Monitoring|GM|Grondwater-monitoringput|Groundwater monitoring well|GMW
 | | | |Grondwater-standonderzoek|Groundwater level dossier|GLD
 | | | |Grondwater-samenstellings-onderzoek|Groundwater analysis report|GAR

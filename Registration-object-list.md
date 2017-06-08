@@ -11,13 +11,13 @@ Bodem- en grondonderzoek|Subsurface Research|SR|Geotechnisch sondeeronderzoek|Co
 | | | |Seismisch onderzoek|Seismic survey|SMS
 | | | |Booronderzoek|Borehole research|BHR
 | | | |Bodemkundig booronderzoek|Borehole research-Pedology|BHR-P
-| | | |Bodemkundig profielkuilonderzoek|Soil pit research|SPR
+| | | |Bodemkundig profielkuil-onderzoek|Soil pit research|SPR
 Bodemkwaliteit|Soil Quality|SQ |Bodemmeetnet|Soil monitoring network|SMN
-| | | |Bodemsamenstellingsonderzoek|Soil analysis report|SAR
-Grondwater-monitoring|Groundwater Monitoring|GM|Grondwatermonitoringput|Groundwater monitoring well|GMW
-| | | |Grondwaterstandonderzoek|Groundwater level dossier|GLD
-| | | |Grondwatersamenstellingsonderzoek|Groundwater analysis report|GAR
-| | | |Grondwatermonitoringnet|Groundwater monitoring network|GMN
+| | | |Bodem-samenstellings-onderzoek|Soil analysis report|SAR
+Grondwater-monitoring|Groundwater Monitoring|GM|Grondwater-monitoringput|Groundwater monitoring well|GMW
+| | | |Grondwater-standonderzoek|Groundwater level dossier|GLD
+| | | |Grondwater-samenstellings-onderzoek|Groundwater analysis report|GAR
+| | | |Grondwaterm-onitoringnet|Groundwater monitoring network|GMN
 | | | |Synthese Grondwaterkwantiteit|Groundwater level synthesis|GLS
 | | | |Synthese Grondwaterkwaliteit||Groundwater quality synthesis|GQS
 Mijnbouwwet|Exploration & Production|EP|Mijnbouwwet boorgatsysteem|Exploration borehole|EBH
@@ -26,12 +26,12 @@ Mijnbouwwet|Exploration & Production|EP|Mijnbouwwet boorgatsysteem|Exploration b
 | | | |Mijnbouwwet productiedossier|Production figures dossier|PFD
 | | | |Mijnbouwwetvergunning|Exploration production (and storage) licence|EPL
 | | | |Koolwaterstof reservedossier|Hydrocarbon reserves dossier|HRD
-Grondwater-gebruik|Groundwater Utilisation|GU |Grondwatergebruiksysteem|Groundwater utilisation facility|GUF
-| | | |Grondwaterproductiedossier|Groundwater production dossier|GPD
+Grondwater-gebruik|Groundwater Utilisation|GU |Grondwater-gebruiksysteem|Groundwater utilisation facility|GUF
+| | | |Grondwater-productiedossier|Groundwater production dossier|GPD
 Modellen|Models and Maps|MM |Bodem-  en grondwatertrappenkaart|Soil and groundwater  map|SGM
 | | | |Geomorfologische kaart|Geomorphological map|GMM
 | | | |REGIS|Hydrogeological model|HGM
 | | | |GeoTOP|GeoTOP model|GTM
-| | | |Koolwaterstofvoorkomen|Hydrocarbon accumulation|HCA
+| | | |Koolwaterstof-voorkomen|Hydrocarbon accumulation|HCA
 
 [1]: https://github.com/BROprogramma/modelinginstructions/blob/master/Kopie%20van%2020170322%20Registratieobjecten%20mnemonics.xlsx?raw=true

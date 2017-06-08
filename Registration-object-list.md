@@ -29,8 +29,8 @@ Mijnbouwwet|Exploration & Production|EP|Mijnbouwwet boorgatsysteem|Exploration b
 Grondwater-gebruik|Groundwater Utilisation|GU |Grondwater-gebruiksysteem|Groundwater utilisation facility|GUF
 | | | |Grondwater-productiedossier|Groundwater production dossier|GPD
 Modellen|Models and Maps|MM |Bodem-  en grondwater-trappenkaart|Soil and groundwater  map|SGM
-| | | |Geomorfologische kaart|Geomorphological map|GMM
-| | | |REGIS|Hydrogeological model|HGM
+| | | |Geomorfologische kaart|Geo-morphological map|GMM
+| | | |REGIS|Hydro-geological model|HGM
 | | | |GeoTOP|GeoTOP model|GTM
 | | | |Koolwaterstof-voorkomen|Hydrocarbon accumulation|HCA
 

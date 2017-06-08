@@ -1,4 +1,4 @@
-* Collaboration: [Basecamp][1]
+* Collaboration: [Basecamp][1]. Used for team-internal chat and messages / discussions, event calendar, file sharing, to do lists.
 * Issue tracker (Mantis or GitHub?)
 * UML editor: Enterprise Architect (EA)
 * Code repository: Subversion as repository for Enterprise Architect projects (EA UML files). Subversion is integrated with EA. 

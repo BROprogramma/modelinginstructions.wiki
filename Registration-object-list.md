@@ -19,7 +19,7 @@ Grondwater-monitoring|Groundwater Monitoring|GM|Grondwater-monitoringput|Groundw
 | | | |Grondwater-samenstellings-onderzoek|Groundwater analysis report|GAR
 | | | |Grondwater-monitoringnet|Groundwater monitoring network|GMN
 | | | |Synthese Grondwater-kwantiteit|Groundwater level synthesis|GLS
-| | | |Synthese Grondwater-kwaliteit||Groundwater quality synthesis|GQS
+| | | |Synthese Grondwater-kwaliteit|Groundwater quality synthesis|GQS
 Mijnbouwwet|Exploration & Production|EP|Mijnbouwwet boorgatsysteem|Exploration borehole|EBH
 | | | |Mijnbouwwet booronderzoek|Exploration borehole research|EBR
 | | | |Mijnbouwwet  putsysteem|Production well system|PWS

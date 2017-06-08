@@ -4,7 +4,7 @@ See [excel file][1]
 
 The overview is also shown below, but requires scrolling (scroll bar is at the bottom). 
 
-BRO Registratiedomein | - english - | Mnm | BRO Registratieobject (type) | - english - | Mnm
+BRO Registratie-domein | - english - | Mnm | BRO Registratie-object (type) | - english - | Mnm
 --------------------- | ----------- | --- | ---------------------------- | ------------|---
 Bodem- en grondonderzoek|Subsurface Research|SR|Geotechnisch sondeeronderzoek|Cone penetration test|CPT
 | | | |Geo-elektrisch onderzoek|Geo-electric survey|GES

@@ -6,9 +6,9 @@ Base information models as much as possible on international or national standar
 
 Preferably, reuse standards in the order in which they are named above. So: international standards first, European ones second, and national standards last. While this is a preference it is not a requirement. In a specific case it may be desirable to choose a national standard over an international one. 
 
-A set of international standards to reuse components from is available in Enterprise Architect. See [Foundation schemas][1]
+A set of international standards to reuse components from is available in Enterprise Architect. See [Foundation schemas][1].
 
-Sometimes reuse of an information model is problematic because, for example, the structure (associations between classes, properties of classes) are too far removed from the requirements of the BRO domain. In that case, at least try to reuse the concepts and definitions i.e. the semantics of the standard.
+Sometimes reuse of an information model is problematic because, for example, the structure (associations between classes, properties of classes) is too far removed from the requirements of the BRO domain. In that case, at least try to reuse the concepts and definitions i.e. the semantics of the standard.
 
 ## 2.	Define concepts before modeling
 _Uncertain if this will be a principle_

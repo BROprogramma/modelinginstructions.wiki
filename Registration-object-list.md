@@ -6,7 +6,7 @@ The overview is also shown below, but requires scrolling (scroll bar is at the b
 
 BRO Registratie-domein | - english - | Mnm | BRO Registratie-object (type) | - english - | Mnm
 --------------------- | ----------- | --- | ---------------------------- | ------------|---
-Bodem- en grond-onderzoek|Subsurface Research|SR|Geotechnisch sondeer-onderzoek|Cone penetration test|CPT
+Bodem- en grond-onderzoek|Subsurface Research|SR|Geotechnisch sondeeronderzoek|Cone penetration test|CPT
 | | | |Geo-elektrisch onderzoek|Geo-electric survey|GES
 | | | |Seismisch onderzoek|Seismic survey|SMS
 | | | |Booronderzoek|Borehole research|BHR

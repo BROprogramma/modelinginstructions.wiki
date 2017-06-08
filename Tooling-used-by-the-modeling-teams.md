@@ -1,4 +1,4 @@
-* Collaboration: Slack for team-internal, informal communication. Team: [BRO-standaarden][1]
+* Collaboration: Basecamp[1]
 * Issue tracker (Mantis or GitHub?)
 * UML editor: Enterprise Architect (EA)
 * Code repository: Subversion as repository for Enterprise Architect projects (EA UML files). Subversion is integrated with EA. 
@@ -9,7 +9,7 @@
 * [ReSpec][3]. This is a W3C tool for creating standards documents in HTML. We will use an adapted version for BRO catalogs (documents containing the official description of registration objects). Work on customized ReSpec is currently in progress. For tips on using ReSpec, see the [W3C ReSpec wiki][4].
 * etc.
 
-[1]: https://bro-standaarden.slack.com
+[1]: https://3.basecamp.com/3407963/projects
 [2]: https://github.com/Imvertor
 [3]: https://github.com/geonovum/respec
 [4]: https://github.com/w3c/respec/wiki/User's-Guide

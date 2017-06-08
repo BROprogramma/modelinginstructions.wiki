@@ -2,7 +2,7 @@
 * Issue tracker (Mantis or GitHub?)
 * UML editor: Enterprise Architect (EA)
 * Code repository: Subversion as repository for Enterprise Architect projects (EA UML files). Subversion is integrated with EA. 
-* Github (BROprogramma) used for: 
+* Github [BROprogramma][4] used for: 
   * this wiki. 
   * public review of BRO information models. 
   * creation of documents using ReSpec.
@@ -14,4 +14,5 @@
 [1]: https://3.basecamp.com/3407963/projects
 [2]: https://github.com/Imvertor
 [3]: https://github.com/geonovum/respec/wiki
+[4]: https://github.com/BROprogramma
 [5]: https://bellekens.com/ea-imvertor/

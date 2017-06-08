@@ -2,7 +2,7 @@ This is an overview of all registration objects, grouped by domain. Both Dutch a
 
 See [excel file][1]
 
-The overview is also shown below, but requires scrolling (scroll bar is at the bottom). 
+The overview is also shown below. 
 
 BRO Registratie-domein | - english - | Mnm | BRO Registratie-object (type) | - english - | Mnm
 --------------------- | ----------- | --- | ---------------------------- | ------------|---

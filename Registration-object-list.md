@@ -18,8 +18,8 @@ Grondwater-monitoring|Groundwater Monitoring|GM|Grondwater-monitoringput|Groundw
 | | | |Grondwater-standonderzoek|Groundwater level dossier|GLD
 | | | |Grondwater-samenstellings-onderzoek|Groundwater analysis report|GAR
 | | | |Grondwater-monitoringnet|Groundwater monitoring network|GMN
-| | | |Synthese Grondwaterkwantiteit|Groundwater level synthesis|GLS
-| | | |Synthese Grondwaterkwaliteit||Groundwater quality synthesis|GQS
+| | | |Synthese Grondwater-kwantiteit|Groundwater level synthesis|GLS
+| | | |Synthese Grondwater-kwaliteit||Groundwater quality synthesis|GQS
 Mijnbouwwet|Exploration & Production|EP|Mijnbouwwet boorgatsysteem|Exploration borehole|EBH
 | | | |Mijnbouwwet booronderzoek|Exploration borehole research|EBR
 | | | |Mijnbouwwet  putsysteem|Production well system|PWS
@@ -29,7 +29,7 @@ Mijnbouwwet|Exploration & Production|EP|Mijnbouwwet boorgatsysteem|Exploration b
 Grondwater-gebruik|Groundwater Utilisation|GU |Grondwater-gebruiksysteem|Groundwater utilisation facility|GUF
 | | | |Grondwater-productiedossier|Groundwater production dossier|GPD
 Modellen|Models and Maps|MM |Bodem-  en grondwater-trappenkaart|Soil and groundwater  map|SGM
-| | | |Geomorfo-logische kaart|Geomorphological map|GMM
+| | | |Geomorfologische kaart|Geomorphological map|GMM
 | | | |REGIS|Hydrogeological model|HGM
 | | | |GeoTOP|GeoTOP model|GTM
 | | | |Koolwaterstof-voorkomen|Hydrocarbon accumulation|HCA

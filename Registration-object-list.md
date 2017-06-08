@@ -10,7 +10,7 @@ Bodem- en grond-onderzoek|Subsurface Research|SR|Geotechnisch sondeeronderzoek|C
 | | | |Geo-elektrisch onderzoek|Geo-electric survey|GES
 | | | |Seismisch onderzoek|Seismic survey|SMS
 | | | |Booronderzoek|Borehole research|BHR
-| | | |Bodemkundig booronderzoek|Borehole research-Pedology|BHR-P
+| | | |Bodemkundig booronderzoek|Borehole research Pedology|BHR-P
 | | | |Bodemkundig profielkuilonderzoek|Soil pit research|SPR
 Bodem-kwaliteit|Soil Quality|SQ |Bodemmeetnet|Soil monitoring network|SMN
 | | | |Bodem-samenstellings-onderzoek|Soil analysis report|SAR

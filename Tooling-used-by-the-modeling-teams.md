@@ -1,4 +1,4 @@
-* Collaboration: Basecamp[1]
+* Collaboration: [Basecamp][1]
 * Issue tracker (Mantis or GitHub?)
 * UML editor: Enterprise Architect (EA)
 * Code repository: Subversion as repository for Enterprise Architect projects (EA UML files). Subversion is integrated with EA. 

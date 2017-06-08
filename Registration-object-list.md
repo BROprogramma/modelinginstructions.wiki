@@ -22,7 +22,7 @@ Grondwater-monitoring|Groundwater Monitoring|GM|Grondwatermonitoringput|Groundwa
 | | | |Synthese Grondwaterkwaliteit||Groundwater quality synthesis|GQS
 Mijnbouwwet|Exploration & Production|EP|Mijnbouwwet boorgatsysteem|Exploration borehole|EBH
 | | | |Mijnbouwwet booronderzoek|Exploration borehole research|EBR
-| | | |Mijnbouwwet  putsysteemProduction well system|PWS
+| | | |Mijnbouwwet  putsysteem|Production well system|PWS
 | | | |Mijnbouwwet productiedossier|Production figures dossier|PFD
 | | | |Mijnbouwwetvergunning|Exploration production (and storage) licence|EPL
 | | | |Koolwaterstof reservedossier|Hydrocarbon reserves dossier|HRD

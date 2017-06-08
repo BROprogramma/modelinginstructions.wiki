@@ -1,4 +1,4 @@
-This is an overview of all registration objects, grouped by domain. Both Dutch and English names are included. The mnemonics are based on the English language name of the registration object. 
+This is an overview of all registration objects, grouped by domain. Both Dutch and English names are included. The mnemonics (acronyms) are based on the English language name of the registration object. 
 
 See [excel file][1]
 

@@ -3,9 +3,9 @@
 * UML editor: Enterprise Architect (EA)
 * Code repository: Subversion as repository for Enterprise Architect projects (EA UML files). Subversion is integrated with EA. 
 * Github (BROprogramma) used for: 
-** this wiki. 
-** public review of BRO information models. 
-** creation of documents using ReSpec.
+  * this wiki. 
+  * public review of BRO information models. 
+  * creation of documents using ReSpec.
 * Imvertor: extension for EA for UML project validation, generation of XML schema, documentation, etc. See [Imvertor documentation][5].
 * Github [Code repository Imvertor][1]
 * ReSpec. This is a W3C tool for creating standards documents in HTML. We use a customized version for BRO catalogs (documents containing the official description of registration objects). For tips on using ReSpec, see the [ReSpec wiki][3].

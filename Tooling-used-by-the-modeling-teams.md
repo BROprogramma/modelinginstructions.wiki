@@ -8,7 +8,7 @@
 ** creation of documents using ReSpec.
 * Imvertor: extension for EA for UML project validation, generation of XML schema, documentation, etc. See [Imvertor documentation][5].
 * Github [Code repository Imvertor][1]
-* [ReSpec][3]. This is a W3C tool for creating standards documents in HTML. We will use an adapted version for BRO catalogs (documents containing the official description of registration objects). Work on customized ReSpec is currently in progress. For tips on using ReSpec, see the [W3C ReSpec wiki][4].
+* [ReSpec][3]. This is a W3C tool for creating standards documents in HTML. We use a customized version for BRO catalogs (documents containing the official description of registration objects). For tips on using ReSpec, see the [ReSpec wiki][4].
 * etc.
 
 [1]: https://3.basecamp.com/3407963/projects

@@ -18,9 +18,11 @@ First define the concepts in your universe of discourse, then create information
 ## 3. Define conceptual and logical models
 BRO information models are created on two abstraction levels: conceptual (also known as 'domain models') and logical (also known as 'product models'). 
 
-For each registration object a conceptual information model is created first. This model must be complete in terms of classes, properties, (attributes and associations including their cardinalities) and definitions and other metadata of all these modeling components. The conceptual model uses Dutch language for all components, but also contains English translations. It describes the registration object independent of software implementation. 
+For each registration object a conceptual information model is created first. This model must be complete in terms of classes, properties, (attributes and associations including their cardinalities) and definitions and other metadata of all these modeling components. (Inter)national standards are used in conceptual models where applicable. The conceptual model uses Dutch language for all components, but also contains English translations. It describes the registration object independent of software implementation. 
 
 When the conceptual model is complete (or near completion) a logical model is derived from it. In this model, the English translations of Dutch terms are used as names of components. The logical model describes the registration object in terms of its implementation in software systems. 
+
+The difference with previous BRO modeling practice is that standards are already applied at the conceptual level. 
 
 ## 4.	Use Metamodel 
 A general metamodel, the [Metamodel voor informatiemodellen][2] has been created by KING, Kadaster and Geonovum, with the goal of using the same meta model in information models created by these organizations and to be used for the DSO (Digital system for the environmental act, i.e. Digitaal stelsel omgevingswet). The BRO information models are based on this meta model (versie 1.0). More specifically:
@@ -44,24 +46,15 @@ Documentation and XML schema’s for exchange of BRO information are generated f
 ## 7.	Serve the BRO users 
 The BRO models must support the goals of the BRO key register. When it comes down to it, it's about the BRO users (more than the BRO data providers). 
 
-## 8.	Domain models vs product models
-For tranche 1, both domain models and product models were developed. Each domain model is described in a BRO catalog. Domain models are implementation independent. BRO product models are based on a certain implementation such as O&M. 
-
-For later tranches, the idea is to create NEN3610 conformant information models directly and using O&M directly when it applies. The reason is that users recognize this and the number of modeling steps is reduced. 
-
-So we only create information models in the sense of what was called 'product models' in tranche 1. 'domain models' are no longer created. 
-
-'product models' in a different sense may be created. For one BRO information model, different product models may be created, for example for different messages for uploading BRO information and for requesting BRO information.  
-
-## 9.	Agile development of information models 
+## 8.	Agile development of information models 
 BRO information models are created in an Agile way. See programmaplan actielijn standaarden for further description of the way of working. 
 
-## 10.	Excellent maintenance 
+## 9.	Excellent maintenance 
 _Uncertain if this will be a principle. This is about maintenance, not development of the standards. Maintenance might be responsibility of another organization and therefore out of scope for this list of principles._
 
 The BRO models must comply with a previously defined minimum quality. Maintenance of BRO standards is organized in compliance with BOMOS and Geonovum’s "Beheer Geo-standaarden". BRO standards are open. They are published under the following license: http://creativecommons.org/licenses/by-nd/3.0/nl/
 
-## 11. Naming conventions
+## 10. Naming conventions
 Conceptual models: 
 * We use Dutch language terms for the names of elements in the model i.e. classes, properties, definitions, etc. 
 * We use natural language words or word combinations with spaces between them, for names of elements in the model i.e. class names, attribute names and target role name of relationships. 

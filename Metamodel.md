@@ -4,7 +4,9 @@ The Metamodel is a product of collaboration between Kadaster, KING and Geonovum.
 
 The Metamodel is implemented in a UML profile that contains stereotypes and tagged values for use in our UML modeling tool of choice, Enterprise Architect. Imvertor also implements this UML profile and checks conformance of UML models against it.
 
-BRO uses an extension of this metamodel, 'KKG-ISO', based on NEN 3610 and the ISO-TC211 modeling rules for geo-information. 
+BRO models information on two different levels, both supported by this metamodel: 
+- Conceptual models. These are modeled in compliance with the Metamodel voor informatiemodellen. 
+- Logical models. These are modeled in compliance with an extension of this metamodel, 'KKG-ISO', based on NEN 3610 and the ISO-TC211 modeling rules for geo-information. 
 
 [1]: https://www.geonovum.nl/onderwerpen/informatiemodellen/nationaal-metamodel-voor-informatiemodellering
 

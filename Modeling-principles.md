@@ -16,7 +16,7 @@ _Uncertain if this will be a principle_
 First define the concepts in your universe of discourse, then create information models in which these concepts are used and the relations between them are modelled. BRO concepts are published in the geoconceptenregister. Each concept has a persistent URI.
 
 ## 3. Define conceptual and logical models
-BRO information models are created on two abstraction levels: conceptual and logical. 
+BRO information models are created on two abstraction levels: conceptual (also known as 'domain models') and logical (also known as 'product models'). 
 
 For each registration object a conceptual information model is created first. This model must be complete in terms of classes, properties, (attributes and associations including their cardinalities) and definitions and other metadata of all these modeling components. The conceptual model uses Dutch language for all components, but also contains English translations. It describes the registration object independent of software implementation. 
 

@@ -23,7 +23,9 @@ For each registration object a conceptual information model is created first. Th
 When the conceptual model is complete (or near completion) a logical model is derived from it. In this model, the English translations of Dutch terms are used as names of components. The logical model describes the registration object in terms of its implementation in software systems. 
 
 ## 4.	Use Metamodel 
-A general metamodel, the [Metamodel voor informatiemodellen][2] has been created by KING, Kadaster and Geonovum, with the goal of using the same meta model in information models created by these organizations and to be used for the DSO (Digital system for the environmental act, i.e. Digitaal stelsel omgevingswet). The BRO information models are based on this metamodel (versie 1.0). More specifically, a profile of this metamodel, which is explicitly aligned with ISO19109, is used (for logical models). We call this KKG-ISO.
+A general metamodel, the [Metamodel voor informatiemodellen][2] has been created by KING, Kadaster and Geonovum, with the goal of using the same meta model in information models created by these organizations and to be used for the DSO (Digital system for the environmental act, i.e. Digitaal stelsel omgevingswet). The BRO information models are based on this meta model (versie 1.0). More specifically:
+* Conceptual BRO models are compliant to the Metamodel voor informatiemodellen (KKG).
+* Logical BRO models are compliant to a profile of this metamodel (KKG-ISO), which is explicitly aligned with ISO19109. 
 
 ## 5.	For logical models: Be NEN3610  compliant
 NEN3610 is one of the geo-standards on the Dutch Comply or Explain list (pas-toe-of-leg-uit lijst). The scope of NEN3610 is information modeling. It supplies terms, definitions, and rules for the exchange of information about spatial objects that are related to the Earth. 
